@@ -1,0 +1,6 @@
+gpu*.log
+__pycache__/
+*.gguf
+*.pyc
+my-run*.json
+.env*

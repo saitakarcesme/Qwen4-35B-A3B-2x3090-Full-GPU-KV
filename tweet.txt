@@ -1,0 +1,5 @@
+I got both KV caches to fit in VRAM on two RTX 3090s, each running Qwen4-35B-A3B with 262K context.
+
+The two replicas averaged 611.0 tok/s combined across 8 coding tasks. My fastest single response hit 336.8 tok/s.
+
+https://github.com/saitakarcesme/Qwen4-35B-A3B-2x3090-Full-GPU-KV

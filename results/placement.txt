@@ -1,0 +1,8 @@
+GPU 0
+cmn  common_fit_a: KV on the card: qwen4exp QSA KV keeps every cell on the GPU at ctx 262144 (-np 1, same placement as host spill; --kv-gpu-tokens N or LLAMA_KVGPU_AUTO=0 seals older cells into host RAM)
+common_speculative_init_result: MTP draft attention window = 249856, sink = 128
+srv    load_model: initializing, n_slots = 1, n_ctx_slot = 262144, kv_unified = 'false'
+GPU 1
+cmn  common_fit_a: KV on the card: qwen4exp QSA KV keeps every cell on the GPU at ctx 262144 (-np 1, same placement as host spill; --kv-gpu-tokens N or LLAMA_KVGPU_AUTO=0 seals older cells into host RAM)
+common_speculative_init_result: MTP draft attention window = 249856, sink = 128
+srv    load_model: initializing, n_slots = 1, n_ctx_slot = 262144, kv_unified = 'false'
